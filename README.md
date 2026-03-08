@@ -5,11 +5,11 @@
 >
 > [seichi-playguide](https://playguide.seichi.click)
 
-# CommandReference
+# takenoko
 
 このサイトはギガンティック☆整地鯖内で使用できるコマンドの使い方などをまとめているコマンドリファレンスサイトです。
 
-[運営チームと有志のプレイヤー](https://github.com/GiganticMinecraft/CommandReference/graphs/contributors)により管理しています。
+[運営チームと有志のプレイヤー](https://github.com/GiganticMinecraft/takenoko/graphs/contributors)により管理しています。
 
 > [!NOTE]
 >
@@ -17,12 +17,12 @@
 
 ## デプロイ
 
-CommandReference は [rust-lang/mdbook](https://github.com/rust-lang/mdBook) を使用し制作しています。
+takenoko は [rust-lang/mdbook](https://github.com/rust-lang/mdBook) を使用し制作しています。
 
 デプロイは GitHub Pages を使用しています。これらの設定は運営チームが行っています。
 
 ## 貢献
 
-CommandReference は誰でも編集に参加することができます。
+takenoko は誰でも編集に参加することができます。
 
 詳しい参加方法については [CONTRIBUTING.md](.github/CONTRIBUTING.md) をご覧ください.
