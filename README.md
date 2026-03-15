@@ -5,7 +5,7 @@
 >
 > [seichi-playguide](https://playguide.seichi.click)
 
-# catalogo_empresas
+# supermusic
 
 このサイトはギガンティック☆整地鯖内で使用できるコマンドの使い方などをまとめているコマンドリファレンスサイトです。
 
